@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulaire de Découverte Acquéreur — Concept Horizon</title>
+  <meta name="description" content="Partagez vos aspirations et critères de recherche avec les conseillers Concept Horizon pour une sélection de biens d'exception parfaitement adaptée à votre art de vivre." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✦%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════
+       EN-TÊTE DE MARQUE
+       ══════════════════════════════════════════════════ -->
+  <div class="app-container">
+
+    <header class="brand-header">
+      <p class="brand-name">Concept Horizon</p>
+      <h1 class="brand-title">Formulaire de <em>Découverte</em> Acquéreur</h1>
+    </header>
+
+    <!-- ══════════════════════════════════════════════════
+         CARTE PRINCIPALE DU FORMULAIRE
+         ══════════════════════════════════════════════════ -->
+    <main class="form-card" role="main">
+
+      <!-- Barre de progression dorée (fine ligne en haut) -->
+      <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" aria-label="Progression du formulaire">
+        <div class="progress-bar" style="width: 25%"></div>
+      </div>
+
+      <!-- Indicateur d'étape -->
+      <div class="step-indicator">
+        <span class="step-label">Étape <span id="etape-courante">1</span> sur 4</span>
+        <div class="step-dots" aria-hidden="true">
+          <div class="step-dot active"></div>
+          <div class="step-dot"></div>
+          <div class="step-dot"></div>
+          <div class="step-dot"></div>
+        </div>
+      </div>
+
+      <div class="form-body">
+
+        <!-- ════════════════════════════════════════════
+             ÉTAPE 1 — Votre Identité
+             ════════════════════════════════════════════ -->
+        <section id="step-1" class="form-step active" aria-label="Étape 1 : Votre identité">
+          <div class="step-heading">
+            <span class="step-eyebrow">Étape 1</span>
+            <h2 class="step-title">Faisons <em>Connaissance</em></h2>
+            <p class="step-subtitle">Afin de personnaliser notre accompagnement, veuillez nous indiquer vos coordonnées.</p>
+          </div>
+
+          <div class="form-grid">
+            <!-- Prénom -->
+            <div class="field">
+              <label class="field-label" for="prenom">Prénom</label>
+              <input id="prenom" class="field-input" type="text" placeholder="Alexandre" autocomplete="given-name" />
+              <span class="field-hint">Ce champ est indispensable.</span>
+            </div>
+
+            <!-- Nom -->
+            <div class="field">
+              <label class="field-label" for="nom">Nom</label>
+              <input id="nom" class="field-input" type="text" placeholder="Beaumont" autocomplete="family-name" />
+              <span class="field-hint">Ce champ est indispensable.</span>
+            </div>
+
+            <!-- Téléphone -->
+            <div class="field">
+              <label class="field-label" for="telephone">Téléphone</label>
+              <input id="telephone" class="field-input" type="tel" placeholder="+33 6 00 00 00 00" autocomplete="tel" />
+              <span class="field-hint">Veuillez indiquer un numéro valide.</span>
+            </div>
+
+            <!-- Email -->
+            <div class="field">
+              <label class="field-label" for="email">Adresse Email</label>
+              <input id="email" class="field-input" type="email" placeholder="contact@exemple.fr" autocomplete="email" />
+              <span class="field-hint">Veuillez indiquer une adresse valide.</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════
+             ÉTAPE 2 — Votre Projet
+             ════════════════════════════════════════════ -->
+        <section id="step-2" class="form-step" aria-label="Étape 2 : Votre projet">
+          <div class="step-heading">
+            <span class="step-eyebrow">Étape 2</span>
+            <h2 class="step-title">Vos <em>Aspirations</em></h2>
+            <p class="step-subtitle">Définissons ensemble le cadre de votre recherche de bien d'exception.</p>
+          </div>
+
+          <!-- Sélecteur de type de bien -->
+          <div class="field">
+            <span class="field-label" id="type-bien-label">Nature du bien</span>
+            <div class="type-cards" role="group" aria-labelledby="type-bien-label">
+              <div class="type-card" data-value="Maison" role="checkbox" aria-checked="false" tabindex="0">
+                <div class="type-card-visual">
+                  <svg class="type-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"/><path d="M9 21V12h6v9"/></svg>
+                </div>
+                <span class="type-card-label">Maison</span>
+              </div>
+              <div class="type-card" data-value="Appartement" role="checkbox" aria-checked="false" tabindex="0">
+                <div class="type-card-visual">
+                  <svg class="type-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 6h6M9 10h6M9 14h6M9 18h6"/></svg>
+                </div>
+                <span class="type-card-label">Appartement</span>
+              </div>
+              <div class="type-card" data-value="Terrain" role="checkbox" aria-checked="false" tabindex="0">
+                <div class="type-card-visual">
+                  <svg class="type-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 17.5L6 13.5L10 17.5L15 11.5L22 18.5V21H2V17.5Z"/><path d="M21 7L18 10L15 7L18 4L21 7Z"/></svg>
+                </div>
+                <span class="type-card-label">Terrain</span>
+              </div>
+            </div>
+            <span id="type-hint" style="display:none; font-size:11px; color:#C94C4C; margin-top:6px;">Veuillez sélectionner au moins un type de bien.</span>
+          </div>
+
+          <div class="form-grid" style="margin-top:24px;">
+            <!-- Budget -->
+            <div class="field full">
+              <label class="field-label" for="budget">Enveloppe maximale (€) — Frais de notaire et travaux inclus</label>
+              <input id="budget" class="field-input" type="text" placeholder="Ex: 250 000" />
+              <span class="field-hint">Veuillez indiquer un montant.</span>
+            </div>
+
+            <!-- Localisation -->
+            <div class="field full">
+              <label class="field-label" for="localisation-input">Secteur(s) de recherche</label>
+              <div id="localisation-wrapper" class="location-tags-wrapper" role="group" aria-label="Secteurs de recherche">
+                <input
+                  id="localisation-input"
+                  class="location-input"
+                  type="text"
+                  placeholder="Ville, quartier ou région..."
+                  aria-label="Ajouter un secteur de recherche"
+                />
+                <button id="btn-add-location" class="btn-add-tag" type="button" aria-label="Ajouter">Ajouter</button>
+              </div>
+              <span id="location-hint" class="field-hint" style="margin-top:6px;">Veuillez ajouter au moins une commune ou un secteur.</span>
+              <span style="font-size:11px; color:#5A5A5A; margin-top:6px; display:block;">Saisissez un secteur et cliquez sur Ajouter ou appuyez sur Entrée.</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════
+             ÉTAPE 3 — Vos Besoins
+             ════════════════════════════════════════════ -->
+        <section id="step-3" class="form-step" aria-label="Étape 3 : Vos besoins">
+          <div class="step-heading">
+            <span class="step-eyebrow">Étape 3</span>
+            <h2 class="step-title">Vos <em>Indispensables</em></h2>
+            <p class="step-subtitle">Précisez les dimensions et attributs indispensables à votre cadre de vie.</p>
+          </div>
+
+          <!-- Métriques principales (Dashboard) -->
+          <div class="metrics-grid">
+            <!-- Surface Habitable -->
+            <div class="metric-item" id="container-surface-habitable">
+              <label class="field-label" for="surface">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                Surface habitable minimale
+              </label>
+              <div style="position:relative;">
+                <input id="surface" class="field-input" type="number" placeholder="150" min="20" />
+                <span style="position:absolute; right:12px; top:50%; transform:translateY(-50%); font-size:12px; color:#555;">m²</span>
+              </div>
+            </div>
+
+            <!-- Surface Terrain Min -->
+            <div class="metric-item hidden-field" id="field-surface-terrain-min">
+              <label class="field-label" for="surface-terrain-min">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                Surface de terrain minimale
+              </label>
+              <div style="position:relative;">
+                <input id="surface-terrain-min" class="field-input" type="number" placeholder="1000" min="0" />
+                <span style="position:absolute; right:12px; top:50%; transform:translateY(-50%); font-size:12px; color:#555;">m²</span>
+              </div>
+            </div>
+
+            <!-- Surface Terrain Max -->
+            <div class="metric-item hidden-field" id="field-surface-terrain-max">
+              <label class="field-label" for="surface-terrain-max">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                Surface de terrain maximale
+              </label>
+              <div style="position:relative;">
+                <input id="surface-terrain-max" class="field-input" type="number" placeholder="Sans limite" min="0" />
+                <span style="position:absolute; right:12px; top:50%; transform:translateY(-50%); font-size:12px; color:#555;">m²</span>
+              </div>
+            </div>
+
+            <!-- Chambres -->
+            <div class="metric-item" id="container-chambres">
+              <label class="field-label">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M5 21H3a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                Chambres
+              </label>
+              <div class="counter-field">
+                <button class="counter-btn" id="chambres-moins" type="button" onclick="modifierChambres(-1)">−</button>
+                <div class="counter-value" id="chambres-value">2</div>
+                <button class="counter-btn" id="chambres-plus" type="button" onclick="modifierChambres(1)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Caractéristiques Catégorisées -->
+          <div style="margin-top: 28px;">
+            <span class="field-label">Caractéristiques & Attentes</span>
+            
+            <!-- Bloc dynamique : Terrain -->
+            <div class="feature-group" id="group-terrain" style="display:none;">
+              <p class="feature-group-title">Le Terrain idéal</p>
+              <div class="feature-tags">
+                <div class="feature-tag" data-value="Constructible">Constructible</div>
+                <div class="feature-tag" data-value="Viabilisé">Viabilisé</div>
+                <div class="feature-tag" data-value="Libre de constructeur">Libre de constructeur</div>
+                <div class="feature-tag" data-value="Borné">Borné</div>
+                <div class="feature-tag" data-value="Plat">Plat</div>
+                <div class="feature-tag" data-value="Arboré">Arboré</div>
+                <div class="feature-tag" data-value="Clôturé">Clôturé</div>
+                <div class="feature-tag" data-value="Agricole">Agricole</div>
+                <div class="feature-tag" data-value="Vue dégagée">Vue dégagée</div>
+              </div>
+            </div>
+
+            <!-- Bloc résidentiel : Extérieur -->
+            <div class="feature-group" id="group-exterieur">
+              <p class="feature-group-title">Extérieur & Détente</p>
+              <div class="feature-tags">
+                <div class="feature-tag" data-value="Piscine">Piscine</div>
+                <div class="feature-tag" data-value="Jardin privatif">Jardin privatif</div>
+                <div class="feature-tag" data-value="Terrasse">Terrasse</div>
+                <div class="feature-tag" data-value="Balcon">Balcon</div>
+                <div class="feature-tag" data-value="Vue panoramique">Vue panoramique</div>
+                <div class="feature-tag" data-value="Plage à pied">Plage à pied</div>
+              </div>
+            </div>
+
+            <!-- Cadre de vie (Général) -->
+            <div class="feature-group" id="group-cadre">
+              <p class="feature-group-title">Cadre de Vie & Environnement</p>
+              <div class="feature-tags">
+                <div class="feature-tag" data-value="Campagne">Campagne</div>
+                <div class="feature-tag" data-value="Bord de mer">Bord de mer</div>
+                <div class="feature-tag" data-value="Urbain">Urbain</div>
+                <div class="feature-tag" data-value="Commerces à pied">Proche commerces</div>
+                <div class="feature-tag" data-value="Transport en commun">Transports</div>
+              </div>
+            </div>
+
+            <!-- Bloc résidentiel : Confort -->
+            <div class="feature-group" id="group-confort">
+              <p class="feature-group-title">Confort & Aménagements</p>
+              <div class="feature-tags">
+                <div class="feature-tag" data-value="Non mitoyen">Maison seule</div>
+                <div class="feature-tag" data-value="Vie de plain-pied">Plain-pied</div>
+                <div class="feature-tag" data-value="Suite parentale">Suite parentale</div>
+                <div class="feature-tag" data-value="Garage">Garage</div>
+                <div class="feature-tag" data-value="WC séparé">WC séparé</div>
+                <div class="feature-tag" data-value="Baignoire">Baignoire</div>
+                <div class="feature-tag" data-value="Douche">Douche</div>
+                <div class="feature-tag" data-value="PMR">Accès PMR</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nouveaux champs : Style et Travaux (Masqués si Terrain seul) -->
+          <div class="form-grid" id="container-style-travaux" style="margin-top: 28px;">
+            <!-- Style de construction -->
+            <div class="field" id="container-style">
+              <label class="field-label">Style de construction</label>
+              <div class="custom-select" id="style-construction-select">
+                <div class="select-trigger" tabindex="0" role="button" aria-haspopup="listbox" aria-expanded="false">
+                  <span class="select-placeholder">Sélectionnez le(s) style(s)</span>
+                  <span class="select-arrow"></span>
+                </div>
+                <div class="select-dropdown" role="listbox">
+                  <label class="select-option"><input type="checkbox" value="Contemporain" /><span>Contemporain</span></label>
+                  <label class="select-option"><input type="checkbox" value="Pierre" /><span>Pierre</span></label>
+                  <label class="select-option"><input type="checkbox" value="Longère" /><span>Longère</span></label>
+                  <label class="select-option"><input type="checkbox" value="Rénovations" /><span>Rénovations</span></label>
+                  <label class="select-option"><input type="checkbox" value="Néo-breton" /><span>Néo-breton</span></label>
+                  <label class="select-option"><input type="checkbox" value="Bois" /><span>Bois</span></label>
+                  <label class="select-option"><input type="checkbox" value="Atypique" /><span>Atypique</span></label>
+                  <label class="select-option"><input type="checkbox" value="Ancien" /><span>Ancien</span></label>
+                  <label class="select-option"><input type="checkbox" value="Neuf" /><span>Neuf</span></label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Type de cuisine -->
+            <div class="field" id="container-cuisine" style="margin-top: 10px;">
+              <label class="field-label">Type de cuisine souhaité</label>
+              <div class="custom-select" id="type-cuisine-select">
+                <div class="select-trigger" tabindex="0" role="button" aria-haspopup="listbox" aria-expanded="false">
+                  <span class="select-placeholder">Ouverte, séparée...</span>
+                  <span class="select-arrow"></span>
+                </div>
+                <div class="select-dropdown" role="listbox">
+                  <label class="select-option"><input type="checkbox" value="Ouverte" /><span>Ouverte</span></label>
+                  <label class="select-option"><input type="checkbox" value="Séparée" /><span>Séparée</span></label>
+                  <label class="select-option"><input type="checkbox" value="Semi-ouverte" /><span>Semi-ouverte</span></label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Type de travaux (Conditionnel - Pleine largeur pour plus de confort) -->
+            <div id="field-type-travaux" class="field full hidden-field" style="margin-top: 10px;">
+              <label class="field-label" for="type-travaux">Type de travaux accepté</label>
+              <input id="type-travaux" class="field-input" type="text" placeholder="Ex: Rafraîchissement, rénovation légère..." />
+            </div>
+          </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════
+             ÉTAPE 4 — Votre Art de Vivre
+             ════════════════════════════════════════════ -->
+        <section id="step-4" class="form-step" aria-label="Étape 4 : Votre art de vivre">
+          <div class="step-heading">
+            <span class="step-eyebrow">Étape 4</span>
+            <h2 class="step-title">Complément d'<em>informations</em></h2>
+            <p class="step-subtitle">Cette expression libre nous permet de saisir l'essence même de votre vision de la vie idéale. Notre intelligence artificielle en extraira votre profil acquéreur.</p>
+          </div>
+
+          <div class="form-grid" style="margin-top: 28px;">
+            <div class="field full">
+              <label class="field-label" for="commentaire">Complément d'informations et vos impératifs spécifiques</label>
+              <textarea
+                id="commentaire"
+                class="field-textarea"
+                placeholder="Décrivez-nous votre art de vivre, vos aspirations, l'atmosphère que vous souhaitez retrouver chez vous, les moments qui comptent et les détails qui font la différence pour vous…"
+                aria-describedby="char-count"
+              ></textarea>
+              <div id="char-count" class="char-count" aria-live="polite">0 / 1000</div>
+            </div>
+          </div>
+
+          <!-- Message d'erreur de soumission -->
+          <div id="erreur-soumission" style="display:none; background:rgba(201,76,76,0.1); border:1px solid rgba(201,76,76,0.3); border-radius:6px; padding:14px 18px; margin-top:16px; font-size:13px; color:#E89090; line-height:1.6; word-wrap: break-word;"></div>
+        </section>
+
+      </div><!-- /form-body -->
+
+      <!-- ════════════════════════════════════════════
+           NAVIGATION (Retour / Suivant / Envoyer)
+           ════════════════════════════════════════════ -->
+      <div class="form-nav">
+
+        <!-- Bouton Retour -->
+        <button id="btn-back" class="btn-back hidden" onclick="etapePrecedente()" aria-label="Revenir à l'étape précédente">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Retour
+        </button>
+
+        <!-- Bouton Suivant -->
+        <button id="btn-next" class="btn-next" onclick="etapeSuivante()" aria-label="Passer à l'étape suivante">
+          Suivant
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <!-- Bouton Envoyer (visible uniquement à l'étape 4) -->
+        <button id="btn-submit" class="btn-submit" style="display:none;" onclick="soumettre()" aria-label="Envoyer votre formulaire de découverte">
+          <div class="btn-spinner" aria-hidden="true"></div>
+          <span class="btn-text">Envoyer</span>
+        </button>
+
+      </div>
+
+    </main><!-- /form-card -->
+
+    <!-- Pied de page discret -->
+    <footer class="app-footer" aria-label="Information légale">
+      Concept Horizon · Confidentiel · Usage interne
+    </footer>
+
+  </div><!-- /app-container -->
+
+  <!-- ══════════════════════════════════════════════════
+       OVERLAY DE CONFIRMATION
+       ══════════════════════════════════════════════════ -->
+  <div id="overlay-confirmation" class="overlay" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+    <div class="overlay-card">
+
+      <span class="overlay-icon" aria-hidden="true">✦</span>
+      <h2 class="overlay-title" id="overlay-title">Demande transmise avec succès</h2>
+      <p class="overlay-subtitle">
+        Votre formulaire de découverte a bien été reçu par l'équipe Concept Horizon.<br />
+        Un conseiller dédié vous contactera dans les meilleurs délais.
+      </p>
+
+      <!-- Section profil IA (masquée si IA indisponible) -->
+      <div id="overlay-profile-section" style="display:none;">
+        <div class="overlay-divider"></div>
+        <p class="overlay-profile-label">✦ Votre profil acquéreur · Analyse Concept Horizon</p>
+        <p class="overlay-profile-text" id="overlay-profile"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
